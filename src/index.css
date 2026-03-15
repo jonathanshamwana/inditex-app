@@ -1,0 +1,35 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --cream: #F5F0E8;
+  --ink: #1A1209;
+  --rust: #C4420A;
+  --teal: #00827F;
+  --gold: #F5A623;
+  --muted: #6B6459;
+  --border: rgba(26, 18, 9, 0.12);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: var(--ink);
+  overflow-x: hidden;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+::selection {
+  background: var(--rust);
+  color: var(--cream);
+}

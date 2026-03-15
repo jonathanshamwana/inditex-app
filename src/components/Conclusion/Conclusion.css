@@ -1,0 +1,166 @@
+.conclusion-section {
+  background: var(--ink);
+  color: var(--cream);
+  padding: 140px 0 80px;
+}
+
+.conclusion-section .section-label {
+  color: rgba(245, 240, 232, 0.35);
+}
+
+.conclusion-block {
+  margin-bottom: 80px;
+  max-width: 720px;
+}
+
+.conclusion-heading {
+  font-size: clamp(32px, 4.5vw, 52px);
+  font-weight: 900;
+  font-style: italic;
+  line-height: 1.2;
+  margin-bottom: 28px;
+  color: var(--cream);
+}
+
+.conclusion-body {
+  font-size: 17px;
+  line-height: 1.85;
+  color: rgba(245, 240, 232, 0.7);
+  font-weight: 300;
+  margin-bottom: 20px;
+}
+
+.wip-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--gold);
+  border: 1px solid rgba(212, 165, 60, 0.4);
+  background: rgba(212, 165, 60, 0.08);
+  padding: 8px 16px;
+  border-radius: 4px;
+}
+
+.wip-badge::before {
+  content: '◆';
+  font-size: 8px;
+  opacity: 0.7;
+}
+
+.bibliography-block {
+  margin-bottom: 64px;
+  padding-bottom: 64px;
+  border-bottom: 1px solid rgba(245, 240, 232, 0.1);
+}
+
+.bibliography-list {
+  list-style: none;
+  counter-reset: bib;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 0;
+}
+
+.bibliography-item {
+  counter-increment: bib;
+  font-size: 14px;
+  line-height: 1.7;
+  color: rgba(245, 240, 232, 0.6);
+  padding-left: 28px;
+  position: relative;
+}
+
+.bibliography-item::before {
+  content: counter(bib) '.';
+  position: absolute;
+  left: 0;
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  color: rgba(245, 240, 232, 0.3);
+}
+
+.bibliography-item em {
+  font-style: italic;
+  color: rgba(245, 240, 232, 0.8);
+}
+
+.bibliography-item a {
+  color: var(--gold);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.ai-block {
+  margin-bottom: 64px;
+}
+
+.ai-toggle {
+  background: none;
+  border: 1px solid rgba(245, 240, 232, 0.15);
+  color: rgba(245, 240, 232, 0.5);
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: border-color 0.2s, color 0.2s;
+  margin-bottom: 0;
+}
+
+.ai-toggle:hover {
+  border-color: rgba(245, 240, 232, 0.35);
+  color: rgba(245, 240, 232, 0.75);
+}
+
+.ai-toggle-icon {
+  font-size: 18px;
+  line-height: 1;
+}
+
+.ai-content {
+  margin-top: 20px;
+  padding: 24px;
+  background: rgba(245, 240, 232, 0.04);
+  border-radius: 8px;
+  border: 1px solid rgba(245, 240, 232, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.ai-content p {
+  font-size: 14px;
+  line-height: 1.75;
+  color: rgba(245, 240, 232, 0.55);
+}
+
+.ai-content a {
+  color: var(--gold);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.notebook-link {
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+}
+
+.footer-bar {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 32px;
+  border-top: 1px solid rgba(245, 240, 232, 0.08);
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  color: rgba(245, 240, 232, 0.25);
+  letter-spacing: 0.05em;
+}

@@ -1,0 +1,78 @@
+.context-section {
+  background: var(--ink);
+  color: var(--cream);
+  padding: 140px 0;
+}
+
+.context-section .section-label {
+  color: rgba(245, 240, 232, 0.4);
+}
+
+.context-block {
+  margin-bottom: 56px;
+}
+
+.context-large {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(24px, 3.5vw, 40px);
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--cream);
+}
+
+.context-large mark {
+  background: none;
+  color: var(--gold);
+  font-style: italic;
+}
+
+.context-large .mark-rust {
+  color: var(--rust);
+}
+
+.context-divider {
+  padding-top: 56px;
+  border-top: 1px solid rgba(245, 240, 232, 0.15);
+}
+
+.context-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+}
+
+.context-body {
+  font-size: 17px;
+  line-height: 1.8;
+  color: rgba(245, 240, 232, 0.75);
+  font-weight: 300;
+}
+
+.context-body a {
+  color: var(--gold);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.context-body strong {
+  color: var(--cream);
+  font-weight: 500;
+}
+
+.context-notebook-link {
+  margin-top: 16px;
+  font-size: 14px;
+}
+
+mark.mark-rust {
+  background: none;
+  color: #E8734A;
+  font-style: normal;
+}
+
+@media (max-width: 700px) {
+  .context-two-col {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
